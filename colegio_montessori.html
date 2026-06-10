@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colegio María Montessori</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background:#f5f5f5;
+            color:#333;
+        }
+
+        header{
+            background:#8B1E3F;
+            color:white;
+            text-align:center;
+            padding:20px;
+        }
+
+        nav{
+            background:#C9A227;
+            padding:15px;
+            text-align:center;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            margin:0 15px;
+            font-weight:bold;
+        }
+
+        .hero{
+            text-align:center;
+            padding:60px 20px;
+            background:#ece7df;
+        }
+
+        .hero img{
+            width:100%;
+            max-height:450px;
+            object-fit:cover;
+            border-radius:15px;
+        }
+
+        section{
+            padding:50px 10%;
+        }
+
+        h2{
+            color:#8B1E3F;
+            text-align:center;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:white;
+            padding:25px;
+            border-radius:15px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .galeria{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(300px,1fr));
+            gap:20px;
+        }
+
+        .galeria img{
+            width:100%;
+            border-radius:15px;
+        }
+
+        footer{
+            background:#4E4E4E;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Colegio María Montessori</h1>
+    <p>"Educar para la vida, con libertad y responsabilidad"</p>
+</header>
+
+<nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#valores">Valores</a>
+    <a href="#instalaciones">Instalaciones</a>
+    <a href="#becas">Becas</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="hero">
+    <!-- CAMBIA escuela.jpg POR TU FOTO -->
+    <img src="imagenes/fachada.jpg" alt="Colegio María Montessori">
+
+    <h2>Bienvenidos</h2>
+
+    <p>
+        Somos una institución educativa comprometida con la formación integral
+        de niñas y niños mediante una educación basada en la autonomía,
+        el respeto y el aprendizaje significativo.
+    </p>
+</section>
+
+<section id="nosotros">
+
+    <h2>Misión</h2>
+
+    <div class="card">
+        Brindar una educación integral inspirada en el pensamiento humanista,
+        fomentando el desarrollo académico, ético y social de los estudiantes.
+    </div>
+
+    <br>
+
+    <h2>Visión</h2>
+
+    <div class="card">
+        Ser una institución educativa reconocida por su calidad académica,
+        disciplina formativa y formación en valores.
+    </div>
+
+</section>
+
+<section id="valores">
+
+    <h2>Valores</h2>
+
+    <div class="grid">
+
+        <div class="card">Responsabilidad</div>
+
+        <div class="card">Honestidad</div>
+
+        <div class="card">Autonomía</div>
+
+        <div class="card">Empatía</div>
+
+        <div class="card">Colaboración</div>
+
+        <div class="card">Amor por el aprendizaje</div>
+
+    </div>
+
+</section>
+
+<section id="instalaciones">
+
+    <h2>Instalaciones</h2>
+
+    <div class="grid">
+
+        <div class="card">12 aulas climatizadas</div>
+
+        <div class="card">Biblioteca escolar</div>
+
+        <div class="card">Salón de cómputo</div>
+
+        <div class="card">Salón de arte</div>
+
+        <div class="card">Canchas deportivas</div>
+
+        <div class="card">Comedor escolar</div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Galería</h2>
+
+    <div class="galeria">
+
+        <!-- CAMBIA ESTAS IMÁGENES POR LAS TUYAS -->
+
+        <img src="imagenes/instalacion1.jpg" alt="Instalaciones">
+
+        <img src="imagenes/instalacion2.jpg" alt="Biblioteca">
+
+        <img src="imagenes/instalacion3.jpg" alt="Salón de clases">
+
+    </div>
+
+</section>
+
+<section id="becas">
+
+    <h2>Programa de Becas</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Beca Integral</h3>
+            <p>100% de apoyo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Beca Alta</h3>
+            <p>75% de apoyo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Beca Media</h3>
+            <p>50% de apoyo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Beca Básica</h3>
+            <p>35% de apoyo.</p>
+        </div>
+
+        <div class="card">
+            <h3>Beca de Apoyo Mínimo</h3>
+            <p>25% de apoyo.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>Costos</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Inscripción</h3>
+            <p>$8,000 anuales</p>
+        </div>
+
+        <div class="card">
+            <h3>Colegiatura</h3>
+            <p>$6,500 mensuales</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contacto">
+
+    <h2>Contacto</h2>
+
+    <div class="card">
+
+        <p><strong>Director:</strong> Pedro Navarro Ruíz</p>
+
+        <p><strong>Horario:</strong> 7:30 a.m. - 3:00 p.m.</p>
+
+        <p><strong>Dirección:</strong> Boulevard del Mar #485, Fracc. Costa de Oro, Boca del Río, Veracruz.</p>
+
+        <p><strong>Teléfono:</strong> 229 034 0789</p>
+
+        <p><strong>Correo:</strong> primaria.mariamontessori@gmail.com</p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h3>Colegio María Montessori</h3>
+
+    <p>Formando estudiantes autónomos, responsables y comprometidos con su comunidad.</p>
+
+</footer>
+
+</body>
+</html>
